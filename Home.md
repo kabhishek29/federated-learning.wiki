@@ -7,7 +7,6 @@ Federated Learning technique allows you to split your complex model training int
 
 
 
-
 Please note that all Sub-models will consume their own local dataset which will be sitting on the low power devices.
 
 
